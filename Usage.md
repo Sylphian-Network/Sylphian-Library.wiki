@@ -1,5 +1,3 @@
-# Usage
-
 The Sylphian Library provides a standardised logging system that follows the PSR-3 logging interface. This page explains how to integrate and use logging functionality in your XenForo add-ons.
 
 ## Basic Usage

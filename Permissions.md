@@ -1,5 +1,3 @@
-# Permissions
-
 To add a permission check for your add-on logs, follow these steps:
 
 1. In your Admin Control Panel, go to: Development → Administrator permissions → Add admin permission

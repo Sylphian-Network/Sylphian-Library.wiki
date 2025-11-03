@@ -1,5 +1,3 @@
-# Automatic Add-on Detection
-
 By default, the logging system automatically attempts to determine which add-on is creating logs by analyzing the call stack:
 
 1. It examines the namespace of the calling code (up to 10 levels in the call stack)

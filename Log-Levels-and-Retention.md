@@ -1,5 +1,3 @@
-# Log Levels & Retention
-
 ## Log Levels
 
 The logger supports the following PSR-3 severity levels:
